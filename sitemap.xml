@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Pending approved Noor Web production subdomain.
+  Run `node scripts/configure-domain.mjs <https://your-approved-noorweb-subdomain>`
+  to populate the canonical homepage <url> entry before launch.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+</urlset>

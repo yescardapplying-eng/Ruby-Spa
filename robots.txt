@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Sitemap: [ACTUAL_PRODUCTION_URL]/sitemap.xml
+# Run `node scripts/configure-domain.mjs <https://your-approved-noorweb-subdomain>` before production launch.
