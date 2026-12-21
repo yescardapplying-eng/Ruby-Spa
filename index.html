@@ -11,20 +11,38 @@
   <!-- Canonical URL: Populate with approved Noor Web subdomain via scripts/configure-domain.mjs -->
   <!-- CANONICAL_URL_SLOT -->
 
+  <!-- Preload Hero LCP Image -->
+  <link
+    rel="preload"
+    as="image"
+    href="assets/images/ruby-spa-luxury-massage-hero.webp"
+    imagesrcset="assets/images/ruby-spa-luxury-massage-hero-480w.webp 480w, assets/images/ruby-spa-luxury-massage-hero-768w.webp 768w, assets/images/ruby-spa-luxury-massage-hero.webp 1000w"
+    imagesizes="(max-width: 767px) 92vw, 440px"
+    fetchpriority="high"
+  >
+
   <!-- Open Graph Metadata -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ruby Spa">
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Ruby Spa | Premium Spa &amp; Massage Services">
   <meta property="og:description" content="Discover relaxing massage and wellness experiences through 45+ spa locations across India. Contact Ruby Spa for appointment assistance.">
-  <!-- OG_URL_AND_IMAGE_SLOT -->
+  <!-- OG_URL_SLOT -->
+  <meta property="og:image" content="assets/images/ruby-spa-social-preview.jpg">
+  <meta property="og:image:secure_url" content="assets/images/ruby-spa-social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Luxury Ruby Spa wellness experience in a warmly illuminated spa setting.">
 
   <!-- Twitter/X Card Metadata -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ruby Spa | Premium Spa &amp; Massage Services">
   <meta name="twitter:description" content="Discover relaxing massage and wellness experiences through 45+ spa locations across India. Contact Ruby Spa for appointment assistance.">
+  <meta name="twitter:image" content="assets/images/ruby-spa-social-preview.jpg">
+  <meta name="twitter:image:alt" content="Luxury Ruby Spa wellness experience in a warmly illuminated spa setting.">
 
-  <!-- Favicons & App Icons (Derived from Approved Ruby Spa Site Icon) -->
+  <!-- Favicons & App Icons -->
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
@@ -396,12 +414,14 @@
   </aside>
 
   <main>
-    <!-- 03. Premium Hero Section -->
+    <!-- 03. Premium Hero Section (No Logo Inside Visual Frame) -->
     <section id="home" class="hero">
       <div class="container hero-grid">
         <div>
           <p class="hero__eyebrow hero-anim hero-anim--1">Nationwide Spa Booking</p>
-          <h1 class="hero__title hero-anim hero-anim--2">Premium Spa &amp; Massage Across India</h1>
+          <h1 class="hero__title hero-anim hero-anim--2">
+            Premium <span class="hero__highlight-word">Spa &amp; Massage</span> Across India
+          </h1>
           <p class="hero__description hero-anim hero-anim--3">
             Discover relaxing spa and massage experiences with Ruby Spa. Explore professional wellness services, transparent pricing and convenient appointment assistance through our network of 45+ spa locations across India.
           </p>
@@ -463,21 +483,21 @@
           </ul>
         </div>
 
-        <!-- Future-Ready Hero Brand Frame -->
-        <div class="hero__visual hero-anim hero-anim--4" data-future-image="hero">
+        <!-- Image 01: Hero Visual Frame (4:5 Luxury Massage Photo) -->
+        <div class="hero__visual hero-anim hero-anim--image">
           <div class="hero-frame">
-            <div class="hero-frame__inner-border">
-              <div class="hero-frame__emblem-wrap">
-                <img src="assets/images/ruby-spa-emblem.png" alt="Ruby Spa Wellness Emblem" width="512" height="512">
-              </div>
-              <p class="hero-frame__label">Ruby Spa &amp; Wellness</p>
-              <p class="hero-frame__caption">Centralized Appointment Desk • Starting from ₹1,500</p>
-              <a class="hero-frame__phone" href="tel:+919771234792" data-cta="call">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-                <span>+91 97712 34792</span>
-              </a>
+            <div class="hero-frame__media">
+              <img
+                src="assets/images/ruby-spa-luxury-massage-hero.webp"
+                srcset="assets/images/ruby-spa-luxury-massage-hero-480w.webp 480w, assets/images/ruby-spa-luxury-massage-hero-768w.webp 768w, assets/images/ruby-spa-luxury-massage-hero.webp 1000w"
+                sizes="(max-width: 767px) 92vw, 440px"
+                alt="Luxury spa massage experience with a therapist in a warmly lit wellness room."
+                width="1000"
+                height="1250"
+                loading="eager"
+                fetchpriority="high"
+                decoding="sync"
+              >
             </div>
           </div>
         </div>
@@ -540,7 +560,7 @@
     <!-- 05. About Ruby Spa Section -->
     <section id="about" class="section section--ivory">
       <div class="container about-grid">
-        <div data-reveal>
+        <div data-reveal="fade-right">
           <span class="section-eyebrow">About Ruby Spa</span>
           <h2 class="section-heading">Discover Ruby Spa</h2>
 
@@ -605,14 +625,19 @@
           </div>
         </div>
 
-        <!-- Future-Ready About Visual Slot -->
-        <aside class="about-panel" data-reveal data-reveal-delay="120" data-future-image="about" aria-label="Centralized Booking Overview">
-          <div class="about-panel__header">
-            <img src="assets/images/ruby-spa-emblem.png" alt="Ruby Spa Icon" width="512" height="512">
-            <div>
-              <h3 class="about-panel__title">Centralized Booking Desk</h3>
-              <p class="about-panel__subtitle">Connect once to locate your nearest spa</p>
-            </div>
+        <!-- Image 02: About Visual Panel -->
+        <aside class="about-panel" data-reveal="fade-left" data-reveal-delay="120" aria-label="Centralized Booking Overview">
+          <div class="about-panel__media image-frame">
+            <img
+              src="assets/images/ruby-spa-premium-wellness-experience.webp"
+              srcset="assets/images/ruby-spa-premium-wellness-experience-480w.webp 480w, assets/images/ruby-spa-premium-wellness-experience-768w.webp 768w, assets/images/ruby-spa-premium-wellness-experience.webp 1200w"
+              sizes="(max-width: 767px) 92vw, (max-width: 1023px) 86vw, 480px"
+              alt="Elegant spa wellness setting with warm lighting and premium treatment facilities."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
           </div>
 
           <div class="about-panel__metrics">
@@ -637,23 +662,12 @@
                 <span>Enquire anytime; branch operating hours vary by location.</span>
               </div>
             </div>
-
-            <div class="about-metric">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/>
-                <path d="M7 7h.01"/>
-              </svg>
-              <div>
-                <strong>Clear INR Treatment Pricing</strong>
-                <span>Seven massage and body care services starting at ₹1,500.</span>
-              </div>
-            </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- 06. Spa & Massage Services Section -->
+    <!-- 06. Spa & Massage Services Section (Images 03 - 09) -->
     <section id="services" class="section section--blush">
       <div class="container">
         <header class="section-header section-header--center" data-reveal>
@@ -666,8 +680,20 @@
 
         <div class="services-grid">
           <!-- Service 01: Aroma Body Massage -->
-          <article class="service-card" data-reveal>
-            <div class="service-card__media" data-future-image="aroma-body-massage" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-aroma-body-massage.webp"
+                srcset="assets/images/ruby-spa-aroma-body-massage-480w.webp 480w, assets/images/ruby-spa-aroma-body-massage-768w.webp 768w, assets/images/ruby-spa-aroma-body-massage.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Aromatherapy body massage with relaxing oils in a luxury spa setting."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 35%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -704,8 +730,20 @@
           </article>
 
           <!-- Service 02: Aroma Head to Toe -->
-          <article class="service-card" data-reveal data-reveal-delay="80">
-            <div class="service-card__media" data-future-image="aroma-head-to-toe" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale" data-reveal-delay="90">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-aroma-head-to-toe-massage.webp"
+                srcset="assets/images/ruby-spa-aroma-head-to-toe-massage-480w.webp 480w, assets/images/ruby-spa-aroma-head-to-toe-massage-768w.webp 768w, assets/images/ruby-spa-aroma-head-to-toe-massage.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Relaxing head-to-toe aromatherapy massage in a premium wellness environment."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 62% 28%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -744,8 +782,20 @@
           </article>
 
           <!-- Service 03: Swedish Massage -->
-          <article class="service-card" data-reveal data-reveal-delay="160">
-            <div class="service-card__media" data-future-image="swedish-massage" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale" data-reveal-delay="180">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-swedish-massage.webp"
+                srcset="assets/images/ruby-spa-swedish-massage-480w.webp 480w, assets/images/ruby-spa-swedish-massage-768w.webp 768w, assets/images/ruby-spa-swedish-massage.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Swedish massage treatment with gentle massage techniques in a relaxing spa room."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 30%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -784,8 +834,20 @@
           </article>
 
           <!-- Service 04: Deep Tissue Massage -->
-          <article class="service-card" data-reveal>
-            <div class="service-card__media" data-future-image="deep-tissue-massage" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-deep-tissue-massage.webp"
+                srcset="assets/images/ruby-spa-deep-tissue-massage-480w.webp 480w, assets/images/ruby-spa-deep-tissue-massage-768w.webp 768w, assets/images/ruby-spa-deep-tissue-massage.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Deep tissue massage treatment in a premium spa environment."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 35%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -825,8 +887,20 @@
           </article>
 
           <!-- Service 05: Body Ubtan -->
-          <article class="service-card" data-reveal data-reveal-delay="80">
-            <div class="service-card__media" data-future-image="body-ubtan" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale" data-reveal-delay="90">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-herbal-body-ubtan.webp"
+                srcset="assets/images/ruby-spa-herbal-body-ubtan-480w.webp 480w, assets/images/ruby-spa-herbal-body-ubtan-768w.webp 768w, assets/images/ruby-spa-herbal-body-ubtan.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Traditional herbal body ubtan treatment with natural skincare ingredients."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 35%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -860,8 +934,20 @@
           </article>
 
           <!-- Service 06: Body Scrub -->
-          <article class="service-card" data-reveal data-reveal-delay="160">
-            <div class="service-card__media" data-future-image="body-scrub" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale" data-reveal-delay="180">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-body-scrub-treatment.webp"
+                srcset="assets/images/ruby-spa-body-scrub-treatment-480w.webp 480w, assets/images/ruby-spa-body-scrub-treatment-768w.webp 768w, assets/images/ruby-spa-body-scrub-treatment.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Body scrub exfoliation treatment in a luxurious spa setting."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 35%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -898,8 +984,20 @@
           </article>
 
           <!-- Service 07: Full Body Polish -->
-          <article class="service-card" data-reveal>
-            <div class="service-card__media" data-future-image="full-body-polish" data-has-image="false"></div>
+          <article class="service-card" data-reveal="scale">
+            <div class="service-card__media image-frame" data-has-image="true">
+              <img
+                src="assets/images/ruby-spa-full-body-polish.webp"
+                srcset="assets/images/ruby-spa-full-body-polish-480w.webp 480w, assets/images/ruby-spa-full-body-polish-768w.webp 768w, assets/images/ruby-spa-full-body-polish.webp 1280w"
+                sizes="(max-width: 767px) 92vw, (max-width: 1119px) 45vw, 360px"
+                alt="Full body polishing treatment with skincare products in a luxury spa room."
+                width="1280"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                style="object-position: 50% 30%;"
+              >
+            </div>
             <div class="service-card__top">
               <div class="icon-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1024,7 +1122,7 @@
             </table>
           </div>
 
-          <!-- Mobile Stacked Pricing List (Zero Horizontal Overflow) -->
+          <!-- Mobile Stacked Pricing List -->
           <ul class="pricing-mobile-list" aria-label="Spa service prices">
             <li class="pricing-mobile-item">
               <div>
@@ -1237,7 +1335,7 @@
       </div>
     </section>
 
-    <!-- 10. Couples & Family Wellness Section -->
+    <!-- 10. Couples & Family Wellness Section (Image 11) -->
     <section id="couples-family" class="section section--ivory">
       <div class="container">
         <header class="section-header section-header--center" data-reveal>
@@ -1247,6 +1345,21 @@
             Ruby Spa welcomes individuals, couples and families looking for relaxing massage and wellness experiences. Contact our booking team to enquire about suitable treatments, appointment arrangements and availability at your nearest spa location.
           </p>
         </header>
+
+        <!-- Image 11: Wide 16:9 Banner -->
+        <div class="couples-banner image-frame" data-reveal="scale">
+          <img
+            src="assets/images/ruby-spa-couples-family-wellness.webp"
+            srcset="assets/images/ruby-spa-couples-family-wellness-480w.webp 480w, assets/images/ruby-spa-couples-family-wellness-768w.webp 768w, assets/images/ruby-spa-couples-family-wellness.webp 1280w"
+            sizes="(max-width: 767px) 92vw, (max-width: 1200px) 92vw, 1144px"
+            alt="Couples enjoying simultaneous massage treatments in a luxury spa setting."
+            width="1280"
+            height="720"
+            loading="lazy"
+            decoding="async"
+            style="object-position: 50% 30%;"
+          >
+        </div>
 
         <div class="couples-grid">
           <article class="couples-card" data-reveal>
@@ -1369,10 +1482,304 @@
       </div>
     </section>
 
-    <!-- 12. Reserved Future Gallery Component (Intentionally not rendered until client-approved images are supplied) -->
+    <!-- 12. Activated Spa Wellness Gallery (Images 12 - 17) -->
+    <section id="gallery" class="section section--ivory">
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">Ambiance &amp; Suites</span>
+          <h2 class="section-heading">Spa Wellness Gallery</h2>
+          <p class="section-intro">
+            Discover a glimpse of luxury, relaxation and refined wellness.
+          </p>
+        </header>
 
-    <!-- 13. Frequently Asked Questions -->
-    <section id="faq" class="section section--ivory">
+        <div class="gallery-grid" role="list">
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-gallery-index="0"
+            data-full-src="assets/images/ruby-spa-luxury-interior.webp"
+            data-full-alt="Luxury spa interior with burgundy furnishings, golden lighting and prepared massage beds."
+            aria-label="Open gallery image: Luxury spa interior"
+          >
+            <img
+              src="assets/images/ruby-spa-luxury-interior.webp"
+              srcset="assets/images/ruby-spa-luxury-interior-480w.webp 480w, assets/images/ruby-spa-luxury-interior-768w.webp 768w, assets/images/ruby-spa-luxury-interior.webp 1200w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Luxury spa interior with burgundy furnishings, golden lighting and prepared massage beds."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-reveal-delay="80"
+            data-gallery-index="1"
+            data-full-src="assets/images/ruby-spa-premium-lounge.webp"
+            data-full-alt="Elegant spa reception lounge with tufted seating and warm ambient lighting."
+            aria-label="Open gallery image: Elegant spa reception lounge"
+          >
+            <img
+              src="assets/images/ruby-spa-premium-lounge.webp"
+              srcset="assets/images/ruby-spa-premium-lounge-480w.webp 480w, assets/images/ruby-spa-premium-lounge-768w.webp 768w, assets/images/ruby-spa-premium-lounge.webp 1200w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Elegant spa reception lounge with tufted seating and warm ambient lighting."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-reveal-delay="160"
+            data-gallery-index="2"
+            data-full-src="assets/images/ruby-spa-aromatherapy-oils-candles.webp"
+            data-full-alt="Warm candlelit rose-petal wellness bath in a luxury spa suite."
+            aria-label="Open gallery image: Candlelit rose-petal wellness bath"
+          >
+            <img
+              src="assets/images/ruby-spa-aromatherapy-oils-candles.webp"
+              srcset="assets/images/ruby-spa-aromatherapy-oils-candles-480w.webp 480w, assets/images/ruby-spa-aromatherapy-oils-candles-768w.webp 768w, assets/images/ruby-spa-aromatherapy-oils-candles.webp 1200w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Warm candlelit rose-petal wellness bath in a luxury spa suite."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-gallery-index="3"
+            data-full-src="assets/images/ruby-spa-premium-treatment-room.webp"
+            data-full-alt="Premium spa treatment room with elegant furnishings and relaxing ambient lighting."
+            aria-label="Open gallery image: Premium spa treatment room"
+          >
+            <img
+              src="assets/images/ruby-spa-premium-treatment-room.webp"
+              srcset="assets/images/ruby-spa-premium-treatment-room-480w.webp 480w, assets/images/ruby-spa-premium-treatment-room-768w.webp 768w, assets/images/ruby-spa-premium-treatment-room.webp 1200w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Premium spa treatment room with elegant furnishings and relaxing ambient lighting."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-reveal-delay="80"
+            data-gallery-index="4"
+            data-full-src="assets/images/ruby-spa-therapist-portrait.webp"
+            data-full-alt="Spa therapist in an elegant uniform preparing essential oils and candles in a luxury wellness setting."
+            aria-label="Open gallery image: Spa therapist preparing wellness bed"
+          >
+            <img
+              src="assets/images/ruby-spa-therapist-portrait.webp"
+              srcset="assets/images/ruby-spa-therapist-portrait-480w.webp 480w, assets/images/ruby-spa-therapist-portrait-768w.webp 768w, assets/images/ruby-spa-therapist-portrait.webp 1200w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Spa therapist in an elegant uniform preparing essential oils and candles in a luxury wellness setting."
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 45% 24%;"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card"
+            role="listitem"
+            data-reveal="scale"
+            data-reveal-delay="160"
+            data-gallery-index="5"
+            data-full-src="assets/images/ruby-spa-luxury-wellness-experience.webp"
+            data-full-alt="Relaxing luxury spa wellness room with rose-petal bed, warm lighting and glass shower suite."
+            aria-label="Open gallery image: Luxury spa wellness suite"
+          >
+            <img
+              src="assets/images/ruby-spa-luxury-wellness-experience.webp"
+              srcset="assets/images/ruby-spa-luxury-wellness-experience-480w.webp 480w, assets/images/ruby-spa-luxury-wellness-experience-768w.webp 768w, assets/images/ruby-spa-luxury-wellness-experience.webp 1024w"
+              sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px"
+              alt="Relaxing luxury spa wellness room with rose-petal bed, warm lighting and glass shower suite."
+              width="1024"
+              height="768"
+              loading="lazy"
+              decoding="async"
+              style="object-position: 50% 60%;"
+            >
+            <span class="gallery-card__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 3 21 3 21 9"/>
+                <polyline points="9 21 3 21 3 15"/>
+                <line x1="21" y1="3" x2="14" y2="10"/>
+                <line x1="3" y1="21" x2="10" y2="14"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <p class="gallery-disclosure" data-reveal>
+          Images shown are illustrative wellness visuals highlighting the atmosphere and treatments offered across our booking network; individual spa rooms vary by location.
+        </p>
+      </div>
+    </section>
+
+    <!-- Google Reviews Carousel (Development Scaffold: Kept Hidden Until Genuine Business Reviews Are Supplied) -->
+    <section id="reviews" class="section section--blush reviews-section" data-reviews-verified="false" hidden aria-label="Customer Reviews">
+      <div class="container">
+        <header class="section-header section-header--center" data-reveal>
+          <span class="section-eyebrow">Customer Experiences</span>
+          <h2 class="section-heading">What Our Customers Say</h2>
+          <p class="section-intro">
+            Discover what customers share about their spa and wellness experiences.
+          </p>
+        </header>
+
+        <div class="reviews-carousel" id="reviews-carousel" aria-roledescription="carousel" aria-label="Customer Reviews Carousel">
+          <div class="reviews-viewport" id="reviews-viewport">
+            <div class="reviews-track" id="reviews-track">
+              <!-- Development Placeholder 01 (Replace with verified customer review before removing hidden attribute) -->
+              <article class="review-card" data-review-slot="1" data-reveal>
+                <div class="review-card__head">
+                  <div class="review-card__avatar" aria-hidden="true">R1</div>
+                  <div>
+                    <p class="review-card__name">[Verified Customer Name 1]</p>
+                    <p class="review-card__date">[Verified Review Date]</p>
+                  </div>
+                </div>
+                <div class="review-card__stars" aria-label="Verified rating pending">★★★★★</div>
+                <p class="review-card__text">[Verified customer review text supplied by the business will be placed here before enabling.]</p>
+              </article>
+
+              <!-- Development Placeholder 02 -->
+              <article class="review-card" data-review-slot="2" data-reveal data-reveal-delay="100">
+                <div class="review-card__head">
+                  <div class="review-card__avatar" aria-hidden="true">R2</div>
+                  <div>
+                    <p class="review-card__name">[Verified Customer Name 2]</p>
+                    <p class="review-card__date">[Verified Review Date]</p>
+                  </div>
+                </div>
+                <div class="review-card__stars" aria-label="Verified rating pending">★★★★★</div>
+                <p class="review-card__text">[Verified customer review text supplied by the business will be placed here before enabling.]</p>
+              </article>
+
+              <!-- Development Placeholder 03 -->
+              <article class="review-card" data-review-slot="3" data-reveal data-reveal-delay="200">
+                <div class="review-card__head">
+                  <div class="review-card__avatar" aria-hidden="true">R3</div>
+                  <div>
+                    <p class="review-card__name">[Verified Customer Name 3]</p>
+                    <p class="review-card__date">[Verified Review Date]</p>
+                  </div>
+                </div>
+                <div class="review-card__stars" aria-label="Verified rating pending">★★★★★</div>
+                <p class="review-card__text">[Verified customer review text supplied by the business will be placed here before enabling.]</p>
+              </article>
+
+              <!-- Development Placeholder 04 -->
+              <article class="review-card" data-review-slot="4" data-reveal data-reveal-delay="300">
+                <div class="review-card__head">
+                  <div class="review-card__avatar" aria-hidden="true">R4</div>
+                  <div>
+                    <p class="review-card__name">[Verified Customer Name 4]</p>
+                    <p class="review-card__date">[Verified Review Date]</p>
+                  </div>
+                </div>
+                <div class="review-card__stars" aria-label="Verified rating pending">★★★★★</div>
+                <p class="review-card__text">[Verified customer review text supplied by the business will be placed here before enabling.]</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="reviews-controls">
+            <button type="button" class="reviews-btn" id="reviews-prev" aria-label="Previous review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"/>
+              </svg>
+            </button>
+            <div class="reviews-dots" id="reviews-dots" role="tablist" aria-label="Select review slide"></div>
+            <button type="button" class="reviews-btn reviews-btn--pause" id="reviews-toggle" aria-label="Pause review carousel" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="4" width="4" height="16"/>
+                <rect x="14" y="4" width="4" height="16"/>
+              </svg>
+            </button>
+            <button type="button" class="reviews-btn" id="reviews-next" aria-label="Next review">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Frequently Asked Questions (All 5 Collapsed Initially, Sequential Single-Open) -->
+    <section id="faq" class="section section--blush">
       <div class="container">
         <header class="section-header section-header--center" data-reveal>
           <span class="section-eyebrow">Helpful Answers</span>
@@ -1382,15 +1789,13 @@
           </p>
         </header>
 
-        <div class="faq-list" data-reveal>
-          <article class="faq-item is-open">
+        <div class="faq-list">
+          <article class="faq-item" data-reveal>
             <h3>
-              <button type="button" class="faq-question" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
                 <span>How can I book a spa?</span>
                 <span class="faq-question__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"/>
-                  </svg>
+                  <span class="faq-plus-minus"></span>
                 </span>
               </button>
             </h3>
@@ -1403,14 +1808,12 @@
             </div>
           </article>
 
-          <article class="faq-item">
+          <article class="faq-item" data-reveal data-reveal-delay="80">
             <h3>
               <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
                 <span>Where is Ruby Spa available?</span>
                 <span class="faq-question__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"/>
-                  </svg>
+                  <span class="faq-plus-minus"></span>
                 </span>
               </button>
             </h3>
@@ -1423,14 +1826,12 @@
             </div>
           </article>
 
-          <article class="faq-item">
+          <article class="faq-item" data-reveal data-reveal-delay="160">
             <h3>
               <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
                 <span>Are couples and families welcome?</span>
                 <span class="faq-question__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"/>
-                  </svg>
+                  <span class="faq-plus-minus"></span>
                 </span>
               </button>
             </h3>
@@ -1443,14 +1844,12 @@
             </div>
           </article>
 
-          <article class="faq-item">
+          <article class="faq-item" data-reveal data-reveal-delay="240">
             <h3>
               <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
                 <span>What are the massage prices?</span>
                 <span class="faq-question__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"/>
-                  </svg>
+                  <span class="faq-plus-minus"></span>
                 </span>
               </button>
             </h3>
@@ -1463,14 +1862,12 @@
             </div>
           </article>
 
-          <article class="faq-item">
+          <article class="faq-item" data-reveal data-reveal-delay="320">
             <h3>
               <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
                 <span>Is appointment booking available 24/7?</span>
                 <span class="faq-question__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"/>
-                  </svg>
+                  <span class="faq-plus-minus"></span>
                 </span>
               </button>
             </h3>
@@ -1534,7 +1931,7 @@
     </section>
 
     <!-- 15. Contact & Booking Assistance Section -->
-    <section id="contact" class="section section--blush">
+    <section id="contact" class="section section--ivory">
       <div class="container">
         <header class="section-header section-header--center" data-reveal>
           <span class="section-eyebrow">Reach Us Directly</span>
@@ -1603,7 +2000,7 @@
   </main>
 
   <!-- 16. Premium Footer -->
-  <footer class="site-footer">
+  <footer class="site-footer" data-reveal>
     <div class="container">
       <div class="footer-grid">
         <div>
@@ -1662,6 +2059,38 @@
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Spa Wellness Gallery Lightbox" aria-hidden="true" hidden>
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery lightbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="22" height="22" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="lightbox__stage" id="lightbox-stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous gallery image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"/>
+          </svg>
+        </button>
+
+        <figure class="lightbox__figure">
+          <img class="lightbox__img" id="lightbox-img" src="" alt="">
+          <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+        </figure>
+
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next gallery image">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- 17. Floating Call & WhatsApp Actions -->
   <div class="floating-actions-desktop" aria-label="Quick Contact Actions">

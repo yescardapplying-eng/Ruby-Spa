@@ -1,8 +1,8 @@
 /**
  * Ruby Spa — Production Subdomain Configuration Helper
- * Usage: node scripts/configure-domain.mjs https://rubyspa.example.noorweb.in
- * Populates canonical URL, Open Graph URL, Organization/WebSite URLs,
- * sitemap.xml, robots.txt, and site.config.json from one approved domain.
+ * Usage: node scripts/configure-domain.mjs https://rubyspa.noorweb.in
+ * Populates canonical URL, Open Graph URL & absolute image URLs,
+ * JSON-LD URLs, sitemap.xml (with image namespace), robots.txt, and site.config.json.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -44,7 +44,7 @@ siteConfigJs = siteConfigJs.replace(
 );
 fs.writeFileSync(siteConfigJsPath, siteConfigJs);
 
-// 3. Update index.html canonical & og:url & JSON-LD url/logo
+// 3. Update index.html canonical, og:url, absolute og/twitter image URLs, and JSON-LD
 const indexPath = path.join(rootDir, 'index.html');
 let html = fs.readFileSync(indexPath, 'utf8');
 html = html.replace(
@@ -52,8 +52,12 @@ html = html.replace(
   `<link rel="canonical" href="${origin}/">`
 );
 html = html.replace(
-  /<!-- OG_URL_AND_IMAGE_SLOT -->/,
+  /<!-- OG_URL_SLOT -->/,
   `<meta property="og:url" content="${origin}/">`
+);
+html = html.replaceAll(
+  'content="assets/images/ruby-spa-social-preview.jpg"',
+  `content="${origin}/assets/images/ruby-spa-social-preview.jpg"`
 );
 html = html.replace(
   /"@id": "#organization",\s*"name": "Ruby Spa",/,
@@ -66,13 +70,31 @@ html = html.replace(
 html = html.replaceAll('"@id": "#organization"', `"@id": "${origin}/#organization"`);
 fs.writeFileSync(indexPath, html);
 
-// 4. Update sitemap.xml
+// 4. Update sitemap.xml with image sitemap entries
 const today = new Date().toISOString().slice(0, 10);
+const images = [
+  ['assets/images/ruby-spa-luxury-massage-hero.webp', 'Ruby Spa Luxury Massage Experience'],
+  ['assets/images/ruby-spa-premium-wellness-experience.webp', 'Ruby Spa Wellness Suite'],
+  ['assets/images/ruby-spa-aroma-body-massage.webp', 'Aroma Body Massage'],
+  ['assets/images/ruby-spa-aroma-head-to-toe-massage.webp', 'Aroma Head to Toe Massage'],
+  ['assets/images/ruby-spa-swedish-massage.webp', 'Swedish Massage'],
+  ['assets/images/ruby-spa-deep-tissue-massage.webp', 'Deep Tissue Massage'],
+  ['assets/images/ruby-spa-herbal-body-ubtan.webp', 'Body Ubtan Treatment'],
+  ['assets/images/ruby-spa-body-scrub-treatment.webp', 'Body Scrub Treatment'],
+  ['assets/images/ruby-spa-full-body-polish.webp', 'Full Body Polish'],
+  ['assets/images/ruby-spa-couples-family-wellness.webp', 'Couples and Family Spa Wellness']
+];
+const imageXml = images
+  .map(([loc, title]) => `    <image:image>\n      <image:loc>${origin}/${loc}</image:loc>\n      <image:title>${title}</image:title>\n    </image:image>`)
+  .join('\n');
+
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>${origin}/</loc>
     <lastmod>${today}</lastmod>
+${imageXml}
   </url>
 </urlset>
 `;
