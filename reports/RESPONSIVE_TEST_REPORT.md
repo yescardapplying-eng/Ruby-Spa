@@ -24,7 +24,7 @@
 |---|---|---|
 | Mobile Navigation Drawer (375px) | PASS | `is-open=true`, close/Escape restored `is-open=false` |
 | Sequential Single-Open FAQ Accordion | PASS | Init open: 0, Click Q1: 1, Mid-collapse gap: 0, Post-340ms Q2 open: 1 |
-| Gallery Lightbox & Keyboard Navigation | PASS | Closed->Open->Next (`Elegant spa reception lounge with tufted seating and warm ambient lighting. (2 / 6)`)->Escape closed |
+| Gallery Lightbox & Keyboard Navigation | PASS | Closed->Open->Next (`Full body polishing treatment with skincare products in a luxury spa room. (2 / 6)`)->Escape closed |
 | Hidden Reviews 2s Infinite Carousel Scaffold | PASS | Hidden by default (`hidden=true`, `data-reviews-verified=false`); in-memory 2.25s test auto-advanced slide index 0 -> 1 |
 | Service Areas Directory Search, PIN & State Filter | PASS | Init: `Showing 860 of 860 verified service areas across 36 States & UTs` | PIN `800001`: `Showing 4 of 860 verified service areas across 36 States & UTs` | Rajasthan: `Showing 56 of 860 verified service areas across 36 States & UTs` |
 | Call & WhatsApp Conversion Links | PASS | Call links: 15 (bad: 0), WhatsApp links: 16 (bad: 0) |

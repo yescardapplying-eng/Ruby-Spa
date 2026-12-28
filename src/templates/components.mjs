@@ -9,7 +9,15 @@ const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..',
 export const BUSINESS = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'business.json'), 'utf8'));
 export const SERVICES = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'services.json'), 'utf8'));
 export const TESTIMONIALS = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'testimonials.json'), 'utf8'));
-export const GALLERY_IMAGES = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'image-manifest.json'), 'utf8')).slice(11, 17);
+const RAW_MANIFEST = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'image-manifest.json'), 'utf8'));
+const MANIFEST_BY_SLOT = new Map(RAW_MANIFEST.map((m) => [m.slot, m]));
+export const GALLERY_IMAGES = ['06', '09', '12', '13', '14', '17']
+  .map((s) => MANIFEST_BY_SLOT.get(s))
+  .filter(Boolean)
+  .map((img) => ({
+    ...img,
+    objectPosition: img.slot === '06' || img.slot === '09' ? '50% 20%' : '50% 50%'
+  }));
 
 export const esc = (s) =>
   String(s ?? '')
@@ -187,7 +195,7 @@ export function renderGallerySection(heading = 'Spa Wellness Gallery', intro = '
           const base = img.file.replace('.webp', '');
           const maxW = img.dims.split('x')[0];
           return `<button type="button" class="gallery-card" role="listitem" data-reveal="scale" data-reveal-delay="${(i % 3) * 80}" data-gallery-index="${i}" data-full-src="/assets/images/${esc(img.file)}" data-full-alt="${esc(img.alt)}" aria-label="Open gallery image: ${esc(img.section)}">
-            <img src="/assets/images/${esc(img.file)}" srcset="/assets/images/${esc(base)}-480w.webp 480w, /assets/images/${esc(base)}-768w.webp 768w, /assets/images/${esc(img.file)} ${maxW}w" sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px" alt="${esc(img.alt)}" width="${maxW}" height="${img.dims.split('x')[1]}" loading="lazy" decoding="async">
+            <img src="/assets/images/${esc(img.file)}" srcset="/assets/images/${esc(base)}-480w.webp 480w, /assets/images/${esc(base)}-768w.webp 768w, /assets/images/${esc(img.file)} ${maxW}w" sizes="(max-width: 419px) 92vw, (max-width: 1023px) 46vw, 370px" alt="${esc(img.alt)}" width="${maxW}" height="${img.dims.split('x')[1]}" loading="lazy" decoding="async" style="object-position:${esc(img.objectPosition || '50% 50%')};">
             <span class="gallery-card__zoom" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
             </span>
