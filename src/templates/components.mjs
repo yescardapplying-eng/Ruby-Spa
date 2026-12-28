@@ -3,8 +3,9 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const rootDir = path.resolve(import.meta.dirname, '..', '..');
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const BUSINESS = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'business.json'), 'utf8'));
 export const SERVICES = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'services.json'), 'utf8'));
 export const TESTIMONIALS = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'testimonials.json'), 'utf8'));

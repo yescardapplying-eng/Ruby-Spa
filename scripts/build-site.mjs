@@ -5,6 +5,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   BUSINESS,
   SERVICES,
@@ -38,7 +39,7 @@ import { STATE_PROFILES } from '../content/states/states-content.mjs';
 import { PUBLISHED_LOCATION_PROFILES } from '../content/locations/locations-content.mjs';
 import { ALL_BLOGS, BLOG_CATEGORIES, BLOGS_BY_SLUG } from '../content/blogs/blogs-data.mjs';
 
-const rootDir = path.resolve(import.meta.dirname, '..');
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distDir = path.join(rootDir, 'dist');
 const today = '2026-12-28';
 
