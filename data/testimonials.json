@@ -1,0 +1,38 @@
+{
+  "verified": false,
+  "note": "Section kept hidden from production until genuine, business-verified customer reviews are supplied. Do not publish placeholder reviews or aggregate ratings.",
+  "placeholders": [
+    {
+      "slot": 1,
+      "initials": "R1",
+      "name": "[Verified Customer Name 1]",
+      "date": "[Verified Review Date]",
+      "rating": 5,
+      "text": "[Verified customer review text supplied by the business will be placed here before enabling.]"
+    },
+    {
+      "slot": 2,
+      "initials": "R2",
+      "name": "[Verified Customer Name 2]",
+      "date": "[Verified Review Date]",
+      "rating": 5,
+      "text": "[Verified customer review text supplied by the business will be placed here before enabling.]"
+    },
+    {
+      "slot": 3,
+      "initials": "R3",
+      "name": "[Verified Customer Name 3]",
+      "date": "[Verified Review Date]",
+      "rating": 5,
+      "text": "[Verified customer review text supplied by the business will be placed here before enabling.]"
+    },
+    {
+      "slot": 4,
+      "initials": "R4",
+      "name": "[Verified Customer Name 4]",
+      "date": "[Verified Review Date]",
+      "rating": 5,
+      "text": "[Verified customer review text supplied by the business will be placed here before enabling.]"
+    }
+  ]
+}

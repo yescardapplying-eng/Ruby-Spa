@@ -1,0 +1,442 @@
+[
+  {
+    "id": "aroma-body-massage",
+    "slug": "aroma-body-massage",
+    "name": "Aroma Body Massage",
+    "shortName": "Aroma Massage",
+    "category": "Massage Therapy",
+    "startingPrice": 1500,
+    "rates": [
+      { "duration": "60 Minutes", "price": 1500, "priceFormatted": "₹1,500" },
+      { "duration": "90 Minutes", "price": 2500, "priceFormatted": "₹2,500" }
+    ],
+    "image": "/assets/images/ruby-spa-aroma-body-massage.webp",
+    "imageAlt": "Aromatherapy body massage with relaxing oils in a luxury spa setting.",
+    "summary": "Enjoy a soothing body massage with aromatic oils and gentle techniques designed to create a calming and relaxing wellness experience.",
+    "seoTitle": "Aroma Body Massage | 60 & 90 Min Sessions | Ruby Spa",
+    "metaDescription": "Explore Aroma Body Massage at Ruby Spa (60 min ₹1,500, 90 min ₹2,500). Enquire via Call or WhatsApp for booking assistance across India.",
+    "h1": "Aroma Body Massage Experience",
+    "introduction": [
+      "Aroma Body Massage combines smooth, unhurried bodywork with gently warmed aromatic botanical oils to help guests unwind from daily routines. Designed around sensory calm, the treatment relies on steady, flowing strokes rather than heavy pressure.",
+      "Across India, guests contact Ruby Spa's booking team to enquire about 60-minute or 90-minute aromatherapy sessions tailored for personal relaxation, weekend restoration, or quiet evening recovery."
+    ],
+    "whatToExpect": [
+      "Consultation prior to the session to confirm aroma oil preference and comfortable pressure levels.",
+      "A softly illuminated, quiet treatment environment prepared with warm towels and aromatic blends.",
+      "Long, rhythmic strokes over the back, shoulders, arms, and legs to encourage effortless relaxation.",
+      "Choice of a focused 60-minute session or an unhurried 90-minute full-body rhythm."
+    ],
+    "treatmentProcess": [
+      "Check-in and brief comfort preference discussion.",
+      "Warm aromatic oil selection suited to personal scent preference.",
+      "Measured full-body application using smooth, continuous strokes.",
+      "Quiet post-session rest period with warm towel wipe-down."
+    ],
+    "idealFor": [
+      "First-time spa guests looking for gentle, non-intrusive relaxation.",
+      "Busy professionals seeking mental decompression after long workdays.",
+      "Travellers wishing to reset comfortably without heavy muscular pressure."
+    ],
+    "preparationGuidance": [
+      "Arrive 10 to 15 minutes ahead of your confirmed appointment timing.",
+      "Avoid heavy meals immediately before your massage session.",
+      "Inform the spa team beforehand about any skin sensitivities or fragrance preferences."
+    ],
+    "precautions": [
+      "Share any allergies to essential oils, botanical extracts, or carrier oils prior to starting.",
+      "Aroma Body Massage is offered strictly as a personal relaxation and wellness experience, not as medical treatment."
+    ],
+    "faqs": [
+      {
+        "q": "What is the price of Aroma Body Massage at Ruby Spa?",
+        "a": "Aroma Body Massage is listed at ₹1,500 for 60 minutes and ₹2,500 for 90 minutes. Contact our booking desk to confirm session availability near your location."
+      },
+      {
+        "q": "Should I choose 60 minutes or 90 minutes?",
+        "a": "A 60-minute session works well for a balanced full-body relaxation routine, while 90 minutes allows slower pacing across the back, shoulders, arms, and legs."
+      },
+      {
+        "q": "Is Aroma Body Massage suitable for first-time visitors?",
+        "a": "Yes, its gentle strokes and soothing atmosphere make it one of the most approachable options for first-time spa guests."
+      }
+    ],
+    "relatedSlugs": ["aroma-head-to-toe", "swedish-massage", "body-ubtan"],
+    "relatedBlogs": ["what-is-aromatherapy-massage", "what-to-expect-during-first-spa-visit", "how-to-prepare-for-a-spa-appointment"]
+  },
+  {
+    "id": "aroma-head-to-toe",
+    "slug": "aroma-head-to-toe",
+    "name": "Aroma Head to Toe",
+    "shortName": "Head to Toe",
+    "category": "Signature Aromatherapy",
+    "startingPrice": 2500,
+    "rates": [
+      { "duration": "60 Minutes", "price": 2500, "priceFormatted": "₹2,500" },
+      { "duration": "90 Minutes", "price": 3500, "priceFormatted": "₹3,500" }
+    ],
+    "image": "/assets/images/ruby-spa-aroma-head-to-toe-massage.webp",
+    "imageAlt": "Relaxing head-to-toe aromatherapy massage in a premium wellness environment.",
+    "summary": "Experience a head-to-toe aromatic massage focused on overall relaxation and personal comfort through a complete body wellness session.",
+    "seoTitle": "Aroma Head to Toe Massage | Complete Session | Ruby Spa",
+    "metaDescription": "Discover Aroma Head to Toe Massage at Ruby Spa (60 min ₹2,500, 90 min ₹3,500). Connect on Call or WhatsApp to check nearby spa availability.",
+    "h1": "Aroma Head to Toe Massage",
+    "introduction": [
+      "Aroma Head to Toe extends traditional body aromatherapy to cover the entire body—from gentle scalp and neck relaxation down through the shoulders, back, hands, legs, and feet.",
+      "This structured session is suited to guests who want an uninterrupted, comprehensive wellness experience rather than focusing only on the back and shoulders."
+    ],
+    "whatToExpect": [
+      "Complete top-to-bottom pacing covering scalp, neck, back, limbs, hands, and feet.",
+      "Consistent aromatic oil application tailored to calm the senses.",
+      "Comfortable, unhurried transitions so the entire body feels evenly attended to.",
+      "Choice of 60-minute or extended 90-minute durations."
+    ],
+    "treatmentProcess": [
+      "Comfort and aroma consultation before the treatment begins.",
+      "Gentle scalp and neck relaxation strokes to ease initial tension.",
+      "Full-body aromatic massage progressing smoothly down the back and legs.",
+      "Dedicated hand and foot strokes to complete the session calmly."
+    ],
+    "idealFor": [
+      "Guests wanting complete head-to-foot coverage in a single appointment.",
+      "Individuals planning a restorative weekend or post-travel wellness break.",
+      "Couples or family members booking a refined signature session."
+    ],
+    "preparationGuidance": [
+      "Let the booking team know if you prefer oil-free scalp strokes or full scalp oiling.",
+      "Hydrate comfortably before and after your session.",
+      "Leave jewellery and watches safely stored before entering the suite."
+    ],
+    "precautions": [
+      "Advise your therapist of any sensitive joints, recent injuries, or fragrance sensitivities.",
+      "Provided strictly as a non-medical relaxation and personal comfort treatment."
+    ],
+    "faqs": [
+      {
+        "q": "How does Aroma Head to Toe differ from Aroma Body Massage?",
+        "a": "While Aroma Body Massage focuses primarily on the torso and limbs, Aroma Head to Toe incorporates dedicated scalp, neck, hand, and foot attention within a single continuous session."
+      },
+      {
+        "q": "What are the pricing options for Aroma Head to Toe?",
+        "a": "Aroma Head to Toe is priced at ₹2,500 for 60 minutes and ₹3,500 for 90 minutes."
+      },
+      {
+        "q": "Can I request a 90-minute session for deeper relaxation?",
+        "a": "Yes. Both 60-minute and 90-minute options can be enquired about via phone or WhatsApp with our booking desk."
+      }
+    ],
+    "relatedSlugs": ["aroma-body-massage", "swedish-massage", "full-body-polish"],
+    "relatedBlogs": ["what-is-aromatherapy-massage", "planning-a-relaxing-weekend-spa-visit", "how-to-choose-the-right-spa-treatment"]
+  },
+  {
+    "id": "swedish-massage",
+    "slug": "swedish-massage",
+    "name": "Swedish Massage",
+    "shortName": "Swedish Massage",
+    "category": "Classic Bodywork",
+    "startingPrice": 1500,
+    "rates": [
+      { "duration": "60 Minutes", "price": 1500, "priceFormatted": "₹1,500" },
+      { "duration": "90 Minutes", "price": 2500, "priceFormatted": "₹2,500" }
+    ],
+    "image": "/assets/images/ruby-spa-swedish-massage.webp",
+    "imageAlt": "Swedish massage treatment with gentle massage techniques in a relaxing spa room.",
+    "summary": "Enjoy a classic massage experience using smooth, flowing movements and comfortable pressure for general relaxation and everyday wellness.",
+    "seoTitle": "Swedish Massage Services & Pricing | Ruby Spa India",
+    "metaDescription": "Book a classic Swedish Massage at Ruby Spa (60 min ₹1,500, 90 min ₹2,500). Call or WhatsApp for 24/7 booking assistance across India.",
+    "h1": "Classic Swedish Massage Session",
+    "introduction": [
+      "Swedish Massage is the foundational spa massage style known worldwide for long, gliding strokes, light kneading, and steady rhythmic pacing. It prioritizes broad comfort and calm rather than intense deep-pressure work.",
+      "Whether you are scheduling your very first spa session or maintaining a regular monthly wellness routine, Swedish Massage offers dependable, balanced relaxation."
+    ],
+    "whatToExpect": [
+      "Long gliding effleurage strokes paired with gentle kneading along major muscle groups.",
+      "Light-to-medium comfortable pressure adjusted to your feedback.",
+      "Warm ambient lighting and quiet surroundings designed for steady unwinding.",
+      "Transparent 60-minute and 90-minute pricing options."
+    ],
+    "treatmentProcess": [
+      "Brief intake confirming pressure preference (light or medium).",
+      "Warm carrier oil application along the back and shoulders.",
+      "Consistent rhythmic strokes across the upper back, lower back, arms, and legs.",
+      "Gentle closing pace so you transition smoothly back to your day."
+    ],
+    "idealFor": [
+      "Desk professionals experiencing everyday stiffness from prolonged sitting.",
+      "First-time spa guests seeking an approachable, comfortable massage.",
+      "Travellers looking for gentle refreshment after flights or road trips."
+    ],
+    "preparationGuidance": [
+      "Communicate openly during the session if you prefer slightly lighter or firmer pressure.",
+      "Arrive slightly early to settle in calmly before your treatment starts."
+    ],
+    "precautions": [
+      "Avoid Swedish massage over fresh cuts, sunburn, or acute skin inflammation.",
+      "This service is a general wellness massage and is not a substitute for clinical physiotherapy or medical care."
+    ],
+    "faqs": [
+      {
+        "q": "What is the cost of a Swedish Massage?",
+        "a": "Swedish Massage at Ruby Spa is ₹1,500 for 60 minutes and ₹2,500 for 90 minutes."
+      },
+      {
+        "q": "Is Swedish Massage painful?",
+        "a": "No. Swedish Massage uses smooth, comfortable pressure designed for relaxation. You can ask for lighter strokes at any point."
+      },
+      {
+        "q": "Should I pick Swedish or Deep Tissue Massage?",
+        "a": "Choose Swedish Massage if you prefer gentle, flowing relaxation; choose Deep Tissue Massage if you prefer firmer, focused pressure."
+      }
+    ],
+    "relatedSlugs": ["deep-tissue-massage", "aroma-body-massage", "body-scrub"],
+    "relatedBlogs": ["swedish-massage-vs-deep-tissue-massage", "understanding-different-massage-techniques", "spa-experiences-for-working-professionals"]
+  },
+  {
+    "id": "deep-tissue-massage",
+    "slug": "deep-tissue-massage",
+    "name": "Deep Tissue Massage",
+    "shortName": "Deep Tissue",
+    "category": "Intensive Bodywork",
+    "startingPrice": 2500,
+    "rates": [
+      { "duration": "60 Minutes", "price": 2500, "priceFormatted": "₹2,500" },
+      { "duration": "90 Minutes", "price": 3500, "priceFormatted": "₹3,500" }
+    ],
+    "image": "/assets/images/ruby-spa-deep-tissue-massage.webp",
+    "imageAlt": "Deep tissue massage treatment in a premium spa environment.",
+    "summary": "A massage experience using firmer, focused pressure for customers who prefer a more intensive approach to relaxation and muscular comfort.",
+    "seoTitle": "Deep Tissue Massage Pricing & Booking | Ruby Spa India",
+    "metaDescription": "Explore Deep Tissue Massage at Ruby Spa (60 min ₹2,500, 90 min ₹3,500). Connect via Call or WhatsApp to find your nearest spa.",
+    "h1": "Focused Deep Tissue Massage",
+    "introduction": [
+      "Deep Tissue Massage uses slower, firmer, and more deliberate strokes compared to Swedish or Aroma sessions. It is intended for guests who enjoy substantial pressure along the shoulders, upper back, lower back, and legs.",
+      "Rather than rushing through strokes, the session maintains steady, unhurried pacing so deeper pressure remains comfortable and controlled."
+    ],
+    "whatToExpect": [
+      "Initial warm-up strokes before transitioning gradually to firmer pressure.",
+      "Focused attention on areas that commonly hold everyday tension such as neck, shoulders, and calves.",
+      "Ongoing pressure check-ins so intensity stays within your comfort range.",
+      "60-minute or 90-minute durations."
+    ],
+    "treatmentProcess": [
+      "Pre-session conversation to identify focus areas and confirm preferred pressure tolerance.",
+      "Warming oil strokes to prepare muscles comfortably.",
+      "Slow, firm strokes applied evenly across shoulders, back, and lower limbs.",
+      "Soothing finishing pace and hydration guidance afterward."
+    ],
+    "idealFor": [
+      "Guests accustomed to firm massage pressure who find light relaxation sessions too mild.",
+      "Regular gym-goers and active individuals seeking thorough muscular comfort.",
+      "Working professionals who prefer slow, deliberate shoulder and back pressure."
+    ],
+    "preparationGuidance": [
+      "Drink water before and after a firm-pressure massage session.",
+      "Speak up immediately if pressure ever feels excessive—effective deep tissue work does not require discomfort."
+    ],
+    "precautions": [
+      "Not recommended immediately after acute injury, surgery, or fever.",
+      "Ruby Spa offers Deep Tissue Massage purely for personal comfort and wellness relaxation, without medical or clinical claims."
+    ],
+    "faqs": [
+      {
+        "q": "How much does Deep Tissue Massage cost?",
+        "a": "Deep Tissue Massage is priced at ₹2,500 for 60 minutes and ₹3,500 for 90 minutes."
+      },
+      {
+        "q": "Can I adjust the pressure during a Deep Tissue session?",
+        "a": "Yes. Always communicate your comfort level so the therapist can moderate pressure smoothly."
+      },
+      {
+        "q": "Is 90 minutes better than 60 minutes for Deep Tissue?",
+        "a": "A 90-minute session allows unhurried focus on both upper-body and lower-body tension areas without shortening transition time."
+      }
+    ],
+    "relatedSlugs": ["swedish-massage", "aroma-head-to-toe", "body-scrub"],
+    "relatedBlogs": ["swedish-massage-vs-deep-tissue-massage", "understanding-different-massage-techniques", "how-to-choose-the-right-spa-treatment"]
+  },
+  {
+    "id": "body-ubtan",
+    "slug": "body-ubtan",
+    "name": "Body Ubtan",
+    "shortName": "Body Ubtan",
+    "category": "Traditional Body Care",
+    "startingPrice": 1500,
+    "rates": [
+      { "duration": "Body Care Session", "price": 1500, "priceFormatted": "₹1,500" }
+    ],
+    "image": "/assets/images/ruby-spa-herbal-body-ubtan.webp",
+    "imageAlt": "Traditional herbal body ubtan treatment with natural skincare ingredients.",
+    "summary": "Discover a traditional body care experience focused on gentle cleansing and refreshing the skin as part of your personal wellness routine.",
+    "seoTitle": "Traditional Body Ubtan Treatment (₹1,500) | Ruby Spa",
+    "metaDescription": "Experience traditional herbal Body Ubtan at Ruby Spa for ₹1,500. Enquire via Call or WhatsApp for booking assistance across India.",
+    "h1": "Traditional Herbal Body Ubtan",
+    "introduction": [
+      "Inspired by time-honored Indian body care rituals, Body Ubtan uses traditional botanical blends mixed into a smooth paste to gently cleanse and refresh the skin's surface.",
+      "Customers frequently enquire about Body Ubtan ahead of festive occasions, family gatherings, or as a gentle natural complement to a calming spa day."
+    ],
+    "whatToExpect": [
+      "Application of smooth traditional ubtan blend across arms, back, and legs.",
+      "Gentle circular polishing motion as the blend settles cleanly.",
+      "Warm rinse and soft towel drying leaving skin clean and refreshed.",
+      "Single transparent session price of ₹1,500."
+    ],
+    "treatmentProcess": [
+      "Skin-sensitivity check before applying herbal ubtan ingredients.",
+      "Even, smooth coating across targeted body zones.",
+      "Brief resting phase followed by gentle manual buffing.",
+      "Warm shower rinse and comfortable post-care moisturizing."
+    ],
+    "idealFor": [
+      "Guests looking for traditional herbal skin-cleansing rituals.",
+      "Pre-event or seasonal personal grooming routines.",
+      "Customers who want gentle surface care without abrasive exfoliants."
+    ],
+    "preparationGuidance": [
+      "Avoid shaving or waxing within 24 hours prior to a herbal paste session.",
+      "Disclose any sensitivities to turmeric, sandalwood, gram flour, or herbal extracts."
+    ],
+    "precautions": [
+      "Avoid applying ubtan over broken skin or active rashes.",
+      "Offered purely as a traditional personal body-care and wellness ritual."
+    ],
+    "faqs": [
+      {
+        "q": "What is the price of Body Ubtan at Ruby Spa?",
+        "a": "Body Ubtan is offered at ₹1,500. Contact our booking desk to check session availability and exact timing options at your nearest location."
+      },
+      {
+        "q": "Can Body Ubtan be paired with a massage?",
+        "a": "Many guests enquire about pairing body care treatments with Aroma or Swedish Massage. Ask our booking team about combined scheduling."
+      },
+      {
+        "q": "What happens during a Body Ubtan session?",
+        "a": "A smooth herbal paste is applied evenly, gently worked across the skin for mild cleansing, and rinsed clean with warm water."
+      }
+    ],
+    "relatedSlugs": ["body-scrub", "full-body-polish", "aroma-body-massage"],
+    "relatedBlogs": ["what-is-traditional-body-ubtan", "body-scrub-vs-body-polishing", "body-care-after-a-spa-session"]
+  },
+  {
+    "id": "body-scrub",
+    "slug": "body-scrub",
+    "name": "Body Scrub",
+    "shortName": "Body Scrub",
+    "category": "Exfoliation & Skincare",
+    "startingPrice": 1500,
+    "rates": [
+      { "duration": "30 Minutes", "price": 1500, "priceFormatted": "₹1,500" }
+    ],
+    "image": "/assets/images/ruby-spa-body-scrub-treatment.webp",
+    "imageAlt": "Body scrub exfoliation treatment in a luxurious spa setting.",
+    "summary": "Enjoy a refreshing body exfoliation experience designed to remove surface buildup and leave your skin feeling smooth and refreshed.",
+    "seoTitle": "Body Scrub Treatment (30 Min — ₹1,500) | Ruby Spa",
+    "metaDescription": "Book a 30-minute Body Scrub exfoliation at Ruby Spa for ₹1,500. Call or WhatsApp our 24/7 booking desk for nearest availability.",
+    "h1": "Refreshing 30-Minute Body Scrub",
+    "introduction": [
+      "A 30-minute Body Scrub provides focused physical exfoliation using fine granular blends combined with conditioning oils. The goal is simple: lift away dull surface buildup and leave skin feeling smooth, clean, and revitalized.",
+      "Because it takes 30 minutes, Body Scrub works both as a crisp standalone refresh and as a pre-massage preparation step."
+    ],
+    "whatToExpect": [
+      "30-minute focused exfoliation across back, arms, and legs.",
+      "Balanced circular pressure tailored for skin comfort.",
+      "Warm rinse to remove granules cleanly without residue.",
+      "Smooth, refreshed skin texture."
+    ],
+    "treatmentProcess": [
+      "Brief skin comfort check before beginning exfoliation.",
+      "Application of moisturizing scrub blend in smooth circular motions.",
+      "Warm rinse inside a clean private shower space.",
+      "Light hydration finish to seal moisture comfortably."
+    ],
+    "idealFor": [
+      "Busy visitors with limited time seeking a crisp 30-minute refresh.",
+      "Travellers recovering from dry cabin air or humid outdoor travel.",
+      "Guests pairing exfoliation before an Aroma or Swedish session."
+    ],
+    "preparationGuidance": [
+      "Wait at least 24 hours after shaving or sunburn before booking a granular scrub.",
+      "Let your therapist know if any body area needs lighter buffing."
+    ],
+    "precautions": [
+      "Not recommended over irritated skin, cuts, or sunburn.",
+      "Designed as cosmetic surface exfoliation and personal relaxation care."
+    ],
+    "faqs": [
+      {
+        "q": "How long is the Body Scrub session and what does it cost?",
+        "a": "Body Scrub is a 30-minute treatment priced transparently at ₹1,500."
+      },
+      {
+        "q": "What is the difference between Body Scrub and Full Body Polish?",
+        "a": "Body Scrub focuses on brisk 30-minute granular exfoliation (₹1,500), while Full Body Polish (₹3,500) provides an extended full-body skincare and conditioning experience."
+      },
+      {
+        "q": "Should I do a Body Scrub before or after a massage?",
+        "a": "Exfoliating before an oil massage helps clear surface buildup first; ask our booking team when coordinating combined sessions."
+      }
+    ],
+    "relatedSlugs": ["full-body-polish", "body-ubtan", "swedish-massage"],
+    "relatedBlogs": ["body-scrub-vs-body-polishing", "a-beginners-guide-to-body-exfoliation", "how-to-choose-body-care-treatments"]
+  },
+  {
+    "id": "full-body-polish",
+    "slug": "full-body-polish",
+    "name": "Full Body Polish",
+    "shortName": "Body Polish",
+    "category": "Luxury Body Care",
+    "startingPrice": 3500,
+    "rates": [
+      { "duration": "Body Care Session", "price": 3500, "priceFormatted": "₹3,500" }
+    ],
+    "image": "/assets/images/ruby-spa-full-body-polish.webp",
+    "imageAlt": "Full body polishing treatment with skincare products in a luxury spa room.",
+    "summary": "Experience a full-body skincare treatment focused on exfoliation and a refreshed, smooth-feeling skin appearance.",
+    "seoTitle": "Full Body Polish Treatment (₹3,500) | Ruby Spa India",
+    "metaDescription": "Discover Full Body Polish skincare at Ruby Spa (₹3,500). Enquire on Call or WhatsApp for booking assistance across 45+ locations.",
+    "h1": "Luxury Full Body Polish",
+    "introduction": [
+      "Full Body Polish is Ruby Spa's comprehensive skin-smoothing ritual. Combining gentle full-body exfoliation with rich nourishing creams and conditioning oils, it focuses on restoring supple texture and a refreshed surface glow.",
+      "Ideal before special celebrations or as a dedicated luxury wellness treat, this session focuses equally on gentle refinement and post-rinse skin comfort."
+    ],
+    "whatToExpect": [
+      "Even full-body application combining mild exfoliation and hydrating polish blends.",
+      "Careful, unhurried buffing techniques that prioritize comfort.",
+      "Warm rinse followed by rich conditioning finish.",
+      "Transparent listed treatment price of ₹3,500."
+    ],
+    "treatmentProcess": [
+      "Skin-preference consultation prior to treatment preparation.",
+      "Gentle cleansing and mild exfoliation across the body.",
+      "Cream-rich polishing phase for nourished skin texture.",
+      "Warm rinse and soothing moisturizing finish."
+    ],
+    "idealFor": [
+      "Guests preparing for weddings, festive celebrations, or special occasions.",
+      "Customers preferring hydrating cream-based polishing over simple dry scrubs.",
+      "Wellness visitors planning an unhurried full-body self-care session."
+    ],
+    "preparationGuidance": [
+      "Avoid hair removal or waxing within 24–48 hours prior to full-body polishing.",
+      "Stay comfortably hydrated and wear loose, breathable clothing afterward."
+    ],
+    "precautions": [
+      "Avoid treatment on broken skin, active rashes, or sunburn.",
+      "Full Body Polish is a cosmetic and wellness skincare experience."
+    ],
+    "faqs": [
+      {
+        "q": "What is the price of Full Body Polish?",
+        "a": "Full Body Polish is listed at ₹3,500. Contact Ruby Spa to confirm scheduling availability and exact session details at your nearest location."
+      },
+      {
+        "q": "How does Full Body Polish differ from a 30-minute Body Scrub?",
+        "a": "Full Body Polish emphasizes a more comprehensive moisturizing and skin-conditioning finish across the entire body compared to a brisk 30-minute Body Scrub."
+      },
+      {
+        "q": "Can I book Full Body Polish on weekends?",
+        "a": "Yes. Reach our 24/7 booking team via phone or WhatsApp ahead of your preferred date to check slot availability."
+      }
+    ],
+    "relatedSlugs": ["body-scrub", "body-ubtan", "aroma-head-to-toe"],
+    "relatedBlogs": ["understanding-full-body-polishing", "body-scrub-vs-body-polishing", "body-care-after-a-spa-session"]
+  }
+]

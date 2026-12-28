@@ -1,0 +1,20 @@
+{
+  "note": "Keyword themes listed below are search-intent hypotheses mapped to pages to avoid cannibalization. No search volumes or difficulty claims are asserted without verified keyword tool data.",
+  "mappings": [
+    { "url": "/", "intent": "Commercial / Brand", "primaryTopic": "Ruby Spa Nationwide Booking", "secondaryTopics": ["spa and massage services India", "45+ spa locations across India"] },
+    { "url": "/about/", "intent": "Informational / Brand", "primaryTopic": "About Ruby Spa", "secondaryTopics": ["centralized spa booking network", "pan-India spa assistance"] },
+    { "url": "/services/", "intent": "Commercial Investigation", "primaryTopic": "Spa & Massage Services Menu", "secondaryTopics": ["spa treatment pricing India", "massage and body care treatments"] },
+    { "url": "/services/aroma-body-massage/", "intent": "Transactional", "primaryTopic": "Aroma Body Massage", "secondaryTopics": ["aromatherapy massage 60 90 min", "aroma body massage price 1500"] },
+    { "url": "/services/aroma-head-to-toe/", "intent": "Transactional", "primaryTopic": "Aroma Head to Toe Massage", "secondaryTopics": ["full body aromatherapy session", "head to toe massage 2500"] },
+    { "url": "/services/swedish-massage/", "intent": "Transactional", "primaryTopic": "Swedish Massage", "secondaryTopics": ["classic relaxing massage India", "Swedish massage 60 90 min pricing"] },
+    { "url": "/services/deep-tissue-massage/", "intent": "Transactional", "primaryTopic": "Deep Tissue Massage", "secondaryTopics": ["firm pressure massage India", "deep tissue massage prices"] },
+    { "url": "/services/body-ubtan/", "intent": "Transactional", "primaryTopic": "Body Ubtan Treatment", "secondaryTopics": ["traditional herbal ubtan spa", "body ubtan price 1500"] },
+    { "url": "/services/body-scrub/", "intent": "Transactional", "primaryTopic": "Body Scrub Treatment", "secondaryTopics": ["30 minute body exfoliation", "body scrub spa price 1500"] },
+    { "url": "/services/full-body-polish/", "intent": "Transactional", "primaryTopic": "Full Body Polish", "secondaryTopics": ["luxury body polishing India", "full body polish price 3500"] },
+    { "url": "/service-areas/", "intent": "Navigational / Local Discovery", "primaryTopic": "Spa Service Areas Across India", "secondaryTopics": ["find spa by PIN code", "state and city spa booking directory"] },
+    { "url": "/gallery/", "intent": "Commercial Investigation", "primaryTopic": "Spa Wellness Gallery", "secondaryTopics": ["luxury spa suite ambiance", "spa treatment rooms"] },
+    { "url": "/blog/", "intent": "Informational", "primaryTopic": "Wellness Journal", "secondaryTopics": ["massage guides", "body care comparisons", "spa booking tips"] },
+    { "url": "/contact/", "intent": "Transactional", "primaryTopic": "Contact Ruby Spa Booking Team", "secondaryTopics": ["Ruby Spa phone number", "WhatsApp spa enquiry 24/7"] },
+    { "url": "/faqs/", "intent": "Informational", "primaryTopic": "Ruby Spa Booking FAQs", "secondaryTopics": ["spa pricing questions", "couples and family spa booking"] }
+  ]
+}

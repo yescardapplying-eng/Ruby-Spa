@@ -1,0 +1,21 @@
+{
+  "brandName": "Ruby Spa",
+  "tagline": "Luxury Spa, Massage & Wellness Booking Across India",
+  "productionUrl": "https://rubyspa.noorweb.in",
+  "phoneDisplay": "+91 97712 34792",
+  "phoneE164": "+919771234792",
+  "whatsappNumber": "919771234792",
+  "currency": "INR",
+  "language": "en-IN",
+  "networkLocationsClaim": "45+ Spa Locations Across India",
+  "bookingAssistance": "24/7 Appointment Assistance",
+  "customerCategories": ["Individuals", "Couples", "Families"],
+  "developerCredit": {
+    "label": "Designed by Noor Web",
+    "name": "Noor Web",
+    "url": "https://noorweb.in/"
+  },
+  "socialPreviewImage": "/assets/images/ruby-spa-social-preview.jpg",
+  "logoPath": "/assets/images/ruby-spa-logo.png",
+  "emblemPath": "/assets/images/ruby-spa-emblem.png"
+}
