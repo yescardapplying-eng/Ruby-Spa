@@ -523,7 +523,7 @@ export function buildLocationPageBody(locData, profile, nearbyLocs, relatedBlogs
           </div>
         </div>
         <div class="page-hero__media page-hero__media--4x5 hero-anim hero-anim--image image-frame">
-          <img src="/assets/images/ruby-spa-luxury-massage-hero.webp" srcset="/assets/images/ruby-spa-luxury-massage-hero-480w.webp 480w, /assets/images/ruby-spa-luxury-massage-hero-768w.webp 768w, /assets/images/ruby-spa-luxury-massage-hero.webp 1000w" sizes="(max-width: 959px) 92vw, 380px" alt="Luxury spa massage experience available for booking in ${esc(locData.name)}." width="1000" height="1250" loading="eager" fetchpriority="high" decoding="sync" style="object-position:50% 22%;">
+          <img src="/assets/images/ruby-spa-luxury-massage-hero.webp" srcset="/assets/images/ruby-spa-luxury-massage-hero-480w.webp 480w, /assets/images/ruby-spa-luxury-massage-hero-768w.webp 768w, /assets/images/ruby-spa-luxury-massage-hero.webp 1000w" sizes="(max-width: 959px) 92vw, 380px" alt="Luxury spa massage experience available for booking in ${esc(locData.name)}." width="1000" height="1250" loading="eager" fetchpriority="high" decoding="sync" style="object-position:50% 15%;">
         </div>
       </div>
     </section>`;

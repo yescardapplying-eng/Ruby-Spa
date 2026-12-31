@@ -1,0 +1,46 @@
+[
+  { "src": "media_1798710988905_127568bd.webp", "dest": "ruby-spa-luxury-massage-hero", "w": 1000, "h": 1250, "sizes": [768, 480], "focalY": 0.14 },
+  { "src": "media_1798710989021_54ebe042.jpg",  "dest": "ruby-spa-couples-family-wellness", "w": 1280, "h": 720, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988838_2bb6f883.webp", "dest": "ruby-spa-therapist-portrait", "w": 1200, "h": 900, "sizes": [768, 480], "focalY": 0.15 },
+
+  { "src": "media_1798711030551_48cabddf.webp", "dest": "ruby-spa-aroma-body-massage", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988855_ace82efc.webp", "dest": "ruby-spa-aroma-head-to-toe-massage", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030551_de34ebc4.webp", "dest": "ruby-spa-swedish-massage", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710989021_3dcdbb45.webp", "dest": "ruby-spa-herbal-body-ubtan", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030582_931c3bba.jpg",  "dest": "ruby-spa-body-scrub-treatment", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+
+  { "src": "media_1798710988888_b88b4f48.webp", "dest": "ruby-spa-blog-swedish-vs-deep-tissue", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030551_48cabddf.webp", "dest": "ruby-spa-blog-aromatherapy-massage", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711050469_d85f0fd2.webp", "dest": "ruby-spa-blog-choose-spa-treatment", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030559_cc08fb49.webp", "dest": "ruby-spa-blog-first-spa-visit", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988971_1b3a6993.webp", "dest": "ruby-spa-blog-massage-techniques", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988838_2bb6f883.webp", "dest": "ruby-spa-blog-prepare-spa-appointment", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.14 },
+
+  { "src": "media_1798711030582_931c3bba.jpg",  "dest": "ruby-spa-blog-body-scrub-vs-polishing", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030695_d105efbb.jpg",  "dest": "ruby-spa-blog-traditional-body-ubtan", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988850_cda8c675.webp", "dest": "ruby-spa-blog-body-exfoliation-guide", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030710_a9e163a4.jpg",  "dest": "ruby-spa-blog-full-body-polishing", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710989021_3dcdbb45.webp", "dest": "ruby-spa-blog-choose-body-care", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030551_6f83b138.webp", "dest": "ruby-spa-blog-post-spa-body-care", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+
+  { "src": "media_1798711030562_aac7d474.webp", "dest": "ruby-spa-blog-weekend-spa-visit", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710989012_1c28901d.webp", "dest": "ruby-spa-blog-working-professionals-spa", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.14 },
+  { "src": "media_1798710989021_54ebe042.jpg",  "dest": "ruby-spa-blog-couples-spa-guide", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030548_9f95add1.webp", "dest": "ruby-spa-blog-plan-wellness-day", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030580_7c472d55.webp", "dest": "ruby-spa-blog-first-time-etiquette", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.34 },
+  { "src": "media_1798711050471_cab51228.webp", "dest": "ruby-spa-blog-select-professional-spa", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+
+  { "src": "media_1798710989122_96641d07.jpg",  "dest": "ruby-spa-blog-mumbai-spa-visit", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710989056_592c02ba.jpg",  "dest": "ruby-spa-blog-jaipur-visitors-wellness", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711050415_aa228e1d.webp", "dest": "ruby-spa-blog-patna-spa-appointment", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988905_1c1736b9.webp", "dest": "ruby-spa-blog-jaisalmer-travel-wellness", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710989012_de230eaa.webp", "dest": "ruby-spa-blog-bengaluru-spa-treatments", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030582_9b6c6a36.webp", "dest": "ruby-spa-blog-goa-travellers-spa", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+
+  { "src": "media_1798711030560_2ad2af89.webp", "dest": "ruby-spa-blog-spa-treatment-prices", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988938_fb896a0c.webp", "dest": "ruby-spa-blog-compare-spa-packages", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711050475_4b8ec91e.webp", "dest": "ruby-spa-blog-questions-before-booking", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798711030577_393a9dd3.webp", "dest": "ruby-spa-blog-identify-trustworthy-spa", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 },
+  { "src": "media_1798710988889_47745266.webp", "dest": "ruby-spa-blog-professional-spa-websites", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.14 },
+  { "src": "media_1798711050473_06bc6a54.webp", "dest": "ruby-spa-blog-digital-marketing-wellness", "w": 1280, "h": 800, "sizes": [768, 480], "focalY": 0.16 }
+]
